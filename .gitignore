@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+models/
+runtimes/
+**/outputs/
+*.part
+**/cookies.txt
+lab_7/submission.json
+lab_7/result.json
+lab_7/*.png
+
+.DS_Store
+.env
+.env.*
+!.env.example

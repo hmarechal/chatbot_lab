@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chatbot local</title>
+  <link rel="stylesheet" href="/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/vendor/markdown-it/markdown-it.min.js" defer></script>
+  <script src="/vendor/katex/katex.min.js" defer></script>
+  <script src="/vendor/markdown-it-texmath/texmath.js" defer></script>
+  <script src="/static/format.js" defer></script>
+  <script src="/exercise.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Chatbot local</h1>
+      <button id="new-chat" type="button">Nouvelle conversation</button>
+    </header>
+
+    <section class="settings" aria-label="Réglages de l’assistant">
+      <label>Instructions de l’assistant (system prompt)
+        <textarea id="system-prompt" rows="3" maxlength="4000">Tu es un assistant pédagogique. Réponds clairement en français.</textarea>
+      </label>
+    </section>
+
+    <section id="conversation" role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions text">
+      <p id="empty">Écris un message pour commencer.</p>
+    </section>
+
+    <p id="status" role="status" aria-live="polite"></p>
+    <form id="composer">
+      <label class="sr-only" for="message">Ton message</label>
+      <textarea id="message" rows="2" placeholder="Ton message…" maxlength="8000" required></textarea>
+      <button id="send" type="submit" disabled>Envoyer</button>
+      <button id="cancel" type="button" disabled>Annuler</button>
+    </form>
+
+    <details>
+      <summary>Qu’a-t-on envoyé à Qwen ?</summary>
+      <pre id="request">Aucune requête envoyée.</pre>
+    </details>
+  </main>
+</body>
+</html>

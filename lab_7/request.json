@@ -1,0 +1,16 @@
+{
+  "prompt": "A small blue robot in a sunny garden",
+  "width": 256,
+  "height": 256,
+  "seed": 42,
+  "batch_count": 1,
+  "sample_params": {
+    "sample_method": "euler",
+    "sample_steps": 4,
+    "guidance": {
+      "txt_cfg": 1.0
+    }
+  },
+  "preview": "none",
+  "output_format": "png"
+}

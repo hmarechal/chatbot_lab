@@ -1,0 +1,47 @@
+[
+  {
+    "role": "qwen",
+    "repository": "unsloth/Qwen3.5-4B-GGUF",
+    "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+    "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+    "local_file": "Qwen3.5-4B-Q4_K_M.gguf",
+    "size": 2740937888,
+    "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+  },
+  {
+    "role": "vision",
+    "repository": "unsloth/Qwen3.5-4B-GGUF",
+    "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+    "filename": "mmproj-BF16.gguf",
+    "local_file": "mmproj-BF16.gguf",
+    "size": 675569344,
+    "sha256": "302b92d565080b9cc0281186979ae75a7429ec23d14f6f7607a035539b21f3a6"
+  },
+  {
+    "role": "flux",
+    "repository": "leejet/FLUX.2-klein-4B-GGUF",
+    "revision": "3b1f5a9dc3abb32238b053aeb3d823c30afdacbd",
+    "filename": "flux-2-klein-4b-Q4_0.gguf",
+    "local_file": "flux-2-klein-4b-Q4_0.gguf",
+    "size": 2460378560,
+    "sha256": "d1023499ef3f2f82ff7c50e6778495195c1b6cc34835741778868428111f9ff4"
+  },
+  {
+    "role": "text_encoder",
+    "repository": "Qwen/Qwen3-4B-GGUF",
+    "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "filename": "Qwen3-4B-Q4_K_M.gguf",
+    "local_file": "Qwen3-4B-Q4_K_M.gguf",
+    "size": 2497280256,
+    "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5"
+  },
+  {
+    "role": "vae",
+    "repository": "Comfy-Org/Flux-2-Klein-4B",
+    "revision": "5b3abca5c0dc1ecd4eaf3340868d09063fc1c965",
+    "filename": "split_files/vae/flux2-vae.safetensors",
+    "local_file": "flux2-vae.safetensors",
+    "size": 336211292,
+    "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "qwen": {
+    "release": "b13171",
+    "windows": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-win-cpu-x64.zip",
+      "sha256": "5d91f747a77f5418ba825ec7f6b7a51c31fdbada720a51ad6ba3c3982525fbef"
+    },
+    "macos": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-macos-arm64.tar.gz",
+      "sha256": "2aabc6be47f7287c30c734c6af2118a765b8e1db17bde84af3a34c134561d84b"
+    }
+  },
+  "flux": {
+    "release": "master-1238-7561dcc",
+    "windows": {
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1238-7561dcc/sd-master-7561dcc-bin-win-cpu-x64.zip",
+      "sha256": "b92a66b8818c1258283c43869529b2918f6069ebc19b85b1af0fb1d980aaf9c0"
+    },
+    "macos": {
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1238-7561dcc/sd-master-7561dcc-bin-Darwin-macOS-26.7.3-arm64.zip",
+      "sha256": "1f23874bfcccb408865f0d9aefe57626a9d1bee203b80586be268a2adb2ece42"
+    }
+  }
+}
